@@ -7,7 +7,8 @@ import { TRPCReactProvider } from "@/trpc/react";
 
 export const metadata: Metadata = {
   title: "Plantera - Smart Plant Care with Arduino & AI",
-  description: "Track your plants' health and growth with IoT sensors and AI-powered insights. Plantera helps you nurture your green friends.",
+  description:
+    "Track your plants' health and growth with IoT sensors and AI-powered insights. Plantera helps you nurture your green friends.",
   icons: [{ rel: "icon", url: "/favicon.ico" }],
 };
 
